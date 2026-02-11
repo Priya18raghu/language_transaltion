@@ -1,0 +1,6 @@
+streamlit
+nltk
+langdetect
+transformers
+torch
+sentencepiece
